@@ -7,6 +7,8 @@ Mobs are changed through the following mods:
 * **Zombie Horse Spawn (Fabric)** by Serilum
 * **So I heard you were talking crap about Minecraft's difficulty?** by sfinc, Pardys, galatynf
 
+**CHANGES:**
+
 * Can attempt to jump gaps
 * Skeleton/Zombie Horse Jockeys can spawn naturally
 * Can be frozen by snowballs
