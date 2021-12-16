@@ -26,14 +26,15 @@
 
 ## **Gameplay Mods:**
 * **Mouse Tweaks** by YaLTeR
-* **No Sneaking Over Magma!** by supersaiyansubtlety
+
+**No Sneaking Over Magma!** by supersaiyansubtlety
 * Magma damages you without Frost Walker
 
-* **On Soul Fire** by MoriyaShiine
+**On Soul Fire** by MoriyaShiine
 * Soul Fire does 2x damage
 * Blue Flames when on fire
 
-* **Survival Flight** by sfort__
+**Survival Flight** by sfort__
 * Introduces Elytra nerfs:
 * Slow falling must be active
 * Must have 6+ Hunger Points
