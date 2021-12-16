@@ -99,6 +99,8 @@ Mobs are changed through the following mods:
 * Flees from player
 *Increased spawn rate
 
+### **Boss:**
+
 **Wither**
 * 400 HP
 * Spawns 3-4 wither skeletons at half HP
