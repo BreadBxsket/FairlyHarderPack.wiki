@@ -78,6 +78,8 @@ Mobs are changed through the following mods:
 * Can spawn riding Hoglins
 * Hostile unless 2+ gold armor pieces
 
+### **Illager:**
+
 **Pillager**
 * 1/4 chance speed bonus
 * Increased piercing chance
