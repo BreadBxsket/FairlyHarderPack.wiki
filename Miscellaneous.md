@@ -26,6 +26,7 @@
 
 ## **Gameplay Mods:**
 * **Mouse Tweaks** by YaLTeR
+* **Xaero's Minimap** by xaero96
 
 **No Sneaking Over Magma!** by supersaiyansubtlety
 * Magma damages you without Frost Walker
@@ -40,5 +41,3 @@
 * Must have 6+ Hunger Points
 * Can't fly within 2 seconds of being hit
 * Doesn't work until the dragon has been defeated
-
-* **Xaero's Minimap** by xaero96
