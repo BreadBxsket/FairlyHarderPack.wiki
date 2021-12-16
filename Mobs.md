@@ -5,7 +5,7 @@ Mobs are changed through the following mods:
 * **Mobs Attempt Parkour** by Barribob
 * **Skeleton Horse Spawn (Fabric)** by Serilum
 * **Zombie Horse Spawn (Fabric)** by Serilum
-* **So I heard you were talking crap about Minecraft's difficulty?** by sfinc, Pardys, galatynf
+* **So I heard you were talking crap about Minecraft's difficulty?** by sfinc
 
 ### **General Changes:**
 
