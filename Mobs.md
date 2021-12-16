@@ -7,13 +7,15 @@ Mobs are changed through the following mods:
 * **Zombie Horse Spawn (Fabric)** by Serilum
 * **So I heard you were talking crap about Minecraft's difficulty?** by sfinc, Pardys, galatynf
 
-### **CHANGES:**
+### **General Changes:**
 
 * Can attempt to jump gaps
 * Skeleton/Zombie Horse Jockeys can spawn naturally
 * Can be frozen by snowballs
 * Mobs won't flee under 50% HP
 * Most mobs hostile to villagers
+
+### **Overworld:**
 
 **Creepers**
 * Will try to get as close as possible
@@ -60,6 +62,8 @@ Mobs are changed through the following mods:
 * Flies through blocks
 * Repelled by light
 * Translucent
+
+### **Nether:**
 
 **Wither Skeleton**
 * Can spawn as baby (1/5)
