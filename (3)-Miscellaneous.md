@@ -28,6 +28,10 @@
 * **Mouse Tweaks** by YaLTeR
 * **Xaero's Minimap** by xaero96
 
+**Bottle Your Xp (Fabric)** by Serilum
+* Allows bottling of XP, at a cost of 10 per bottle
+* Bottles drop an average 7xp
+
 **No Sneaking Over Magma!** by supersaiyansubtlety
 * Magma damages you without Frost Walker
 
